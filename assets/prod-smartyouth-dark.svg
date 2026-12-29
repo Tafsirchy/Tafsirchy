@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 188" width="384" height="188" role="img" aria-label="Smart Youth ICT — smartyouthict.com">
+  <defs><clipPath id="c"><rect x="0.5" y="0.5" width="383" height="187" rx="12" /></clipPath></defs>
+  <rect x="0.5" y="0.5" width="383" height="187" rx="12" fill="#0f1117" stroke="#283144" stroke-width="1" />
+  <rect clip-path="url(#c)" x="0" y="0" width="384" height="3.5" fill="#e06d53" />
+
+  <rect x="20" y="20" width="160" height="22" rx="11" fill="#131c18" stroke="#224634" stroke-width="1" />
+  <circle cx="32" cy="31" r="3" fill="#3fb950" />
+  <text x="41" y="34.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#7ee787">smartyouthict.com</text>
+
+  <text x="364" y="34.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#8b949e" text-anchor="end">EDTECH</text>
+
+  <text x="20" y="76" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.5" fill="#f8fafc">Smart Youth ICT</text>
+  <text x="20" y="99" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#b4bfd0">Youth learning &amp; hub mapping platform</text>
+  <text x="20" y="116" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#b4bfd0">with video courses &amp; Stripe commerce.</text>
+
+  <line x1="20" y1="138" x2="364" y2="138" stroke="#1f2636" stroke-width="1" />
+  <text x="20" y="164" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8b949e">Next.js · Express · MongoDB · Stripe</text>
+  <text x="364" y="164" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#f3a691" text-anchor="end">Live ↗</text>
+</svg>
