@@ -58,7 +58,7 @@
       <!-- Layer 2 -->
       <rect x="22" y="98" width="240" height="30" rx="7" stroke="#d8dce6" stroke-width="1" fill="#faf9f6" />
       <circle cx="36" cy="113" r="3.5" fill="#c04d35" />
-      <text x="48" y="117" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#1f2328">API · Node / NestJS / Go</text>
+      <text x="48" y="117" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#1f2328">API · Node / Express / NestJS</text>
 
       <!-- Layer 3 -->
       <rect x="22" y="142" width="240" height="30" rx="7" stroke="#d8dce6" stroke-width="1" fill="#faf9f6" />
@@ -101,9 +101,9 @@
       <tspan dx="10" fill="#b4bcc9">·</tspan>
       <tspan dx="10" fill="#0f1117">Redis</tspan>
       <tspan dx="10" fill="#b4bcc9">·</tspan>
-      <tspan dx="10" fill="#0f1117">Go</tspan>
+      <tspan dx="10" fill="#0f1117">MongoDB</tspan>
       <tspan dx="10" fill="#b4bcc9">·</tspan>
-      <tspan dx="10" fill="#0f1117">Rust</tspan>
+      <tspan dx="10" fill="#0f1117">Prisma</tspan>
     </text>
   </g>
 

@@ -154,19 +154,11 @@ My deepest engineering builds — ranked by **system architecture, multi-tenancy
 
 Languages, frameworks, backend systems, databases, and cloud infrastructure — **29 technologies across 5 layers**.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,html,css,c,cpp,cs,py,go,rust,react,nextjs,tailwind,figma&theme=dark&perline=14" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,ts,html,css,c,cpp,cs,py,go,rust,react,nextjs,tailwind,figma&theme=light&perline=14" />
-    <img alt="Core Languages and Frontend Engineering Icons" src="https://skillicons.dev/icons?i=js,ts,html,css,c,cpp,cs,py,go,rust,react,nextjs,tailwind,figma&theme=dark&perline=14" />
-  </picture>
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,mysql,prisma,redis,firebase,git,github,vercel,netlify,postman&theme=dark&perline=14" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,mysql,prisma,redis,firebase,git,github,vercel,netlify,postman&theme=light&perline=14" />
-    <img alt="Backend, Databases, and DevOps Icons" src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,mysql,prisma,redis,firebase,git,github,vercel,netlify,postman&theme=dark&perline=14" />
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg" />
+  <img alt="Skills & Technologies — 29 technologies across 5 production layers" src="./assets/skills-dark.svg" width="100%" />
+</picture>
 
 | Domain | Focus | Technologies |
 | :--- | :--- | :--- |
