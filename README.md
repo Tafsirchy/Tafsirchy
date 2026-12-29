@@ -10,7 +10,7 @@
   <a href="https://www.linkedin.com/in/tafsirchy"><img src="https://img.shields.io/badge/LinkedIn-tafsirchy-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/chy_tafsir"><img src="https://img.shields.io/badge/X-%40chy__tafsir-18181B?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://discord.gg/M9ZZvQbQY9"><img src="https://img.shields.io/badge/Discord-Join-4752C4?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://www.facebook.com/tafsir.chowdhury.973567"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.facebook.com/tafsirchy.16"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
 
 <picture>
@@ -197,5 +197,5 @@ Languages, frameworks, backend systems, databases, and cloud infrastructure — 
   &nbsp;
   <a href="https://tafsirchy.vercel.app"><img src="https://img.shields.io/badge/Explore_Portfolio-tafsirchy.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore Portfolio" /></a>
   <br /><br />
-  <sub>Uttara, Dhaka, Bangladesh (UTC+6) &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/tafsirchy">LinkedIn</a> &nbsp;·&nbsp; <a href="https://x.com/chy_tafsir">X</a> &nbsp;·&nbsp; <a href="https://discord.gg/M9ZZvQbQY9">Discord</a> &nbsp;·&nbsp; <a href="https://www.facebook.com/tafsir.chowdhury.973567">Facebook</a></sub>
+  <sub>Uttara, Dhaka, Bangladesh (UTC+6) &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/tafsirchy">LinkedIn</a> &nbsp;·&nbsp; <a href="https://x.com/chy_tafsir">X</a> &nbsp;·&nbsp; <a href="https://discord.gg/M9ZZvQbQY9">Discord</a> &nbsp;·&nbsp; <a href="https://www.facebook.com/tafsirchy.16">Facebook</a></sub>
 </p>
