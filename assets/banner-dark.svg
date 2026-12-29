@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="M Tafsirul Islam Chowdhury — Full-Stack Software Engineer">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#8b949e" opacity="0.3" />
+    </pattern>
+    <linearGradient id="dotFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f1117" stop-opacity="1" />
+      <stop offset="52%" stop-color="#0f1117" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#0f1117" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.9" />
+      <stop offset="42%" stop-color="#2a3142" stop-opacity="1" />
+      <stop offset="100%" stop-color="#2a3142" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="1199" height="279" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Canvas -->
+    <rect width="1200" height="280" fill="#0f1117" />
+
+    <!-- Architectural dot grid masked to right side -->
+    <rect x="0" y="0" width="1200" height="280" fill="url(#dots)" />
+    <rect x="0" y="0" width="1200" height="280" fill="url(#dotFade)" />
+
+    <!-- Right-side subtle architectural mark -->
+    <g transform="translate(860, 46)" fill="none">
+      <!-- Outer drafting frame -->
+      <rect x="0" y="0" width="276" height="188" rx="12" stroke="#242b3a" stroke-width="1" fill="#131722" fill-opacity="0.78" />
+      <line x1="0" y1="32" x2="276" y2="32" stroke="#242b3a" stroke-width="1" />
+      <circle cx="18" cy="16" r="3" fill="#e06d53" opacity="0.9" />
+      <circle cx="30" cy="16" r="3" fill="#6366f1" opacity="0.8" />
+      <circle cx="42" cy="16" r="3" fill="#3fb950" opacity="0.8" />
+      <text x="258" y="20" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e" text-anchor="end">stack.ts</text>
+
+      <!-- Layered system wireframe -->
+      <rect x="22" y="54" width="232" height="28" rx="6" stroke="#31394d" stroke-width="1" fill="#0f1117" />
+      <circle cx="36" cy="68" r="3.5" fill="#6366f1" />
+      <text x="48" y="72" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#dce3ee">UI · Next.js 16 / React 19</text>
+
+      <rect x="22" y="96" width="232" height="28" rx="6" stroke="#31394d" stroke-width="1" fill="#0f1117" />
+      <circle cx="36" cy="110" r="3.5" fill="#e06d53" />
+      <text x="48" y="114" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#dce3ee">API · Node / NestJS / Go</text>
+
+      <rect x="22" y="138" width="232" height="28" rx="6" stroke="#31394d" stroke-width="1" fill="#0f1117" />
+      <circle cx="36" cy="152" r="3.5" fill="#3fb950" />
+      <text x="48" y="156" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#dce3ee">Data · Postgres / Redis</text>
+
+      <!-- Vertical spine connectors -->
+      <line x1="138" y1="82" x2="138" y2="96" stroke="#3a4358" stroke-width="1" />
+      <line x1="138" y1="124" x2="138" y2="138" stroke="#3a4358" stroke-width="1" />
+    </g>
+
+    <!-- Status / identity meta -->
+    <circle cx="70" cy="69" r="4" fill="#3fb950" />
+    <text x="84" y="73" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.4" fill="#9ca7b8">tafsirchy  ·  Dhaka, Bangladesh  ·  Open to remote roles</text>
+
+    <!-- Primary Display Name -->
+    <text x="64" y="130" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.3" fill="#f5f7fa">M Tafsirul Islam Chowdhury</text>
+
+    <!-- Positioning Subtitle -->
+    <text x="64" y="168" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400" letter-spacing="-0.2" fill="#a9b4c4">Full-Stack Software Engineer — Product Systems &amp; Scalable Web Architecture</text>
+
+    <!-- Precision divider -->
+    <line x1="64" y1="202" x2="780" y2="202" stroke="url(#accentRule)" stroke-width="1" />
+
+    <!-- Bottom technical line -->
+    <text x="64" y="234" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#8b949e">
+      <tspan fill="#c9d2e0">TypeScript</tspan>
+      <tspan dx="10" fill="#475066">/</tspan>
+      <tspan dx="10" fill="#c9d2e0">Next.js 16</tspan>
+      <tspan dx="10" fill="#475066">/</tspan>
+      <tspan dx="10" fill="#c9d2e0">NestJS</tspan>
+      <tspan dx="10" fill="#475066">/</tspan>
+      <tspan dx="10" fill="#c9d2e0">PostgreSQL</tspan>
+      <tspan dx="10" fill="#475066">/</tspan>
+      <tspan dx="10" fill="#c9d2e0">Redis</tspan>
+      <tspan dx="10" fill="#475066">/</tspan>
+      <tspan dx="10" fill="#c9d2e0">Go</tspan>
+      <tspan dx="10" fill="#475066">/</tspan>
+      <tspan dx="10" fill="#c9d2e0">Rust</tspan>
+    </text>
+  </g>
+
+  <!-- Crisp outer hairline border -->
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="14" fill="none" stroke="#242b3a" stroke-width="1" />
+</svg>
