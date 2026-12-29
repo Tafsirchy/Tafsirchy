@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="M Tafsirul Islam Chowdhury — Full-Stack Software Engineer" src="./banner.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=2" />
+  <img alt="M Tafsirul Islam Chowdhury — Full-Stack Software Engineer" src="./banner.svg?v=2" width="100%" />
 </picture>
 
 <p align="center">
