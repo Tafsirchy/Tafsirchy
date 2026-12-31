@@ -136,15 +136,15 @@ My deepest engineering builds — ranked by **system architecture, multi-tenancy
 </details>
 
 <details>
-<summary><strong>▸ Additional Shipped Platforms (#8–#11 · MyChamber · Bristiii · Bakery &amp; Co. · MotruBi)</strong></summary>
+<summary><strong>▸ Additional Shipped Platforms (#8–#11 · MyChamber · MotruBi · Bristiii · Bakery &amp; Co.)</strong></summary>
 <br />
 
 | Rank | Platform | Category | Highlights | Stack | Links |
 | :---: | :--- | :--- | :--- | :--- | :--- |
 | **#8** | **MyChamber** | Healthcare SaaS | Bilingual (`EN / বাংলা`) clinic ops with live serial queue, OTP booking, Door QR walk-in & TV kiosk. | `Next.js` `TypeScript` `Tailwind` `Zod` | [Live](https://mychamber-eta.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/mychamber) · [Code](https://github.com/Tafsirchy/MyChamber) |
-| **#9** | **Bristiii** | Art Gallery & Commerce | Museum-grade online art gallery with GSAP generative art, curator tools, OAuth/JWT & `PDFKit` certificates. | `Next.js 16` `Express 5` `MongoDB` `Stripe` `GSAP` | [Live](https://bristiii-web.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/bristiii-art-gallery) · [Code](https://github.com/Tafsirchy/Artwork-E-commerce-Platform) |
-| **#10** | **Bakery & Co.** | D2C Food Commerce | Storefront with `Leaflet` delivery tracking, Stripe checkout & 3-role dashboards (Customer/Manager/Admin). | `Next.js 16` `Express` `MongoDB` `Stripe` `Leaflet` | [Live](https://online-bakery-shop-frontend.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/bakery-and-co) · [Code](https://github.com/Tafsirchy/Online-Bakery-Shop-Frontend) |
-| **#11** | **MotruBi** | Vertical E-Commerce | Motorcycle storefront with custom quote requests, Stripe/COD payments, order tracking & role dashboards. | `Next.js 16` `React 19` `NextAuth` `Stripe` | [Live](https://motrubi.vercel.app/) · [Case Study](https://tafsirchy.vercel.app/projects/motrubi-ecommerce) · [Code](https://github.com/Tafsirchy/Nextjs-Project) |
+| **#9** | **MotruBi** | B2C + B2B Dealership | Decoupled motorcycle showroom & wholesale dealer platform — 4 roles, PDF quotes (`jsPDF`), `helmet`/rate-limit/`Zod` API security & backend tests. | `Next.js 16` `TypeScript` `Express` `MongoDB` `Zod` `Stripe` | [Live](https://motrubi.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/motrubi-ecommerce) · [Code](https://github.com/Tafsirchy/Motrubi) |
+| **#10** | **Bristiii** | Art Gallery & Commerce | Museum-grade online art gallery with GSAP generative art, curator tools, OAuth/JWT & `PDFKit` certificates. | `Next.js 16` `Express 5` `MongoDB` `Stripe` `GSAP` | [Live](https://bristiii-web.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/bristiii-art-gallery) · [Code](https://github.com/Tafsirchy/Artwork-E-commerce-Platform) |
+| **#11** | **Bakery & Co.** | D2C Food Commerce | Storefront with `Leaflet` delivery tracking, Stripe checkout & 3-role dashboards (Customer/Manager/Admin). | `Next.js 16` `Express` `MongoDB` `Stripe` `Leaflet` | [Live](https://online-bakery-shop-frontend.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/bakery-and-co) · [Code](https://github.com/Tafsirchy/Online-Bakery-Shop-Frontend) |
 
 </details>
 
