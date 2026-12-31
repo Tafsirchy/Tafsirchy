@@ -45,7 +45,7 @@ Commercial platforms shipped and operating on live `.live` / `.com` domains — 
           <img alt="Smart24 — smart24.live" src="./assets/prod-smart24-dark.svg?v=3" width="100%" />
         </picture>
       </a>
-      <sub>&nbsp;<strong>#1</strong> · <a href="https://www.smart24.live"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/smart24-corporate-ecommerce">Case Study</a></sub>
+      <sub>&nbsp;<strong>#1</strong> · <a href="https://www.smart24.live"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/smart24-corporate-ecommerce">Case Study</a> · <a href="https://tafsirchy.vercel.app/projects/smart24-corporate-ecommerce/spec">Spec</a></sub>
     </td>
     <td width="33.3%" valign="top">
       <a href="https://www.smartyouthict.com">
@@ -55,7 +55,7 @@ Commercial platforms shipped and operating on live `.live` / `.com` domains — 
           <img alt="Smart Youth ICT — smartyouthict.com" src="./assets/prod-smartyouth-dark.svg?v=2" width="100%" />
         </picture>
       </a>
-      <sub>&nbsp;<strong>#2</strong> · <a href="https://www.smartyouthict.com"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/smart-youth-ict">Case Study</a></sub>
+      <sub>&nbsp;<strong>#2</strong> · <a href="https://www.smartyouthict.com"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/smart-youth-ict">Case Study</a> · <a href="https://tafsirchy.vercel.app/projects/smart-youth-ict/spec">Spec</a></sub>
     </td>
     <td width="33.3%" valign="top">
       <a href="https://www.shwapnerthikana.com">
@@ -65,14 +65,14 @@ Commercial platforms shipped and operating on live `.live` / `.com` domains — 
           <img alt="Shwapner Thikana LTD — shwapnerthikana.com" src="./assets/prod-shwapner-dark.svg?v=2" width="100%" />
         </picture>
       </a>
-      <sub>&nbsp;<strong>#3</strong> · <a href="https://www.shwapnerthikana.com"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/shwapner-thikana-ltd">Case Study</a></sub>
+      <sub>&nbsp;<strong>#3</strong> · <a href="https://www.shwapnerthikana.com"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/shwapner-thikana-ltd">Case Study</a> · <a href="https://tafsirchy.vercel.app/projects/shwapner-thikana-ltd/spec">Spec</a></sub>
     </td>
   </tr>
 </table>
 
 ### Flagship Product &amp; Architecture Builds
 
-My deepest engineering builds — ranked by **system architecture, multi-tenancy, security depth, testing, and domain complexity**. *(Repositories are private; live previews &amp; case studies are linked below, and code walkthroughs are available on request.)*
+My deepest engineering builds — ranked by **system architecture, multi-tenancy, security depth, testing, and domain complexity**. Source repositories are private (commercial / proprietary builds). Each project links directly to its Live App, Case Study, and public Technical Specification (module layout, RBAC matrix, API surface, schema &amp; verification checks).
 
 <table>
   <tr>
@@ -84,7 +84,7 @@ My deepest engineering builds — ranked by **system architecture, multi-tenancy
           <img alt="Nodly — Multi-tenant Agency & Client Portal" src="./assets/card-nodly-dark.svg?v=3" width="100%" />
         </picture>
       </a>
-      <sub>&nbsp;<strong>#4</strong> · <a href="https://getnodly.vercel.app"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/nodly">Case Study</a></sub>
+      <sub>&nbsp;<strong>#4</strong> · <a href="https://getnodly.vercel.app"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/nodly">Case Study</a> · <a href="https://tafsirchy.vercel.app/projects/nodly/spec">Spec</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://fairfixbd.vercel.app">
@@ -94,7 +94,7 @@ My deepest engineering builds — ranked by **system architecture, multi-tenancy
           <img alt="FairFix — Reverse-Bidding Auto Repair Marketplace" src="./assets/card-firefix-dark.svg?v=2" width="100%" />
         </picture>
       </a>
-      <sub>&nbsp;<strong>#5</strong> · <a href="https://fairfixbd.vercel.app"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/fairfix">Case Study</a></sub>
+      <sub>&nbsp;<strong>#5</strong> · <a href="https://fairfixbd.vercel.app"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/fairfix">Case Study</a> · <a href="https://tafsirchy.vercel.app/projects/fairfix/spec">Spec</a></sub>
     </td>
   </tr>
   <tr>
@@ -106,7 +106,7 @@ My deepest engineering builds — ranked by **system architecture, multi-tenancy
           <img alt="BLOOD&LIFE — Bilingual National Emergency Blood Dispatch PWA" src="./assets/card-bloodlife-dark.svg?v=2" width="100%" />
         </picture>
       </a>
-      <sub>&nbsp;<strong>#6</strong> · <a href="https://blood-life-drab.vercel.app"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/blood-and-life">Case Study</a></sub>
+      <sub>&nbsp;<strong>#6</strong> · <a href="https://blood-life-drab.vercel.app"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/blood-and-life">Case Study</a> · <a href="https://tafsirchy.vercel.app/projects/blood-and-life/spec">Spec</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://thikkoro.vercel.app">
@@ -116,7 +116,7 @@ My deepest engineering builds — ranked by **system architecture, multi-tenancy
           <img alt="ThikKoro — Two-Sided Appliance Repair Marketplace" src="./assets/card-thikkoro-dark.svg?v=3" width="100%" />
         </picture>
       </a>
-      <sub>&nbsp;<strong>#7</strong> · <a href="https://thikkoro.vercel.app"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/thikkoro">Case Study</a></sub>
+      <sub>&nbsp;<strong>#7</strong> · <a href="https://thikkoro.vercel.app"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/thikkoro">Case Study</a> · <a href="https://tafsirchy.vercel.app/projects/thikkoro/spec">Spec</a></sub>
     </td>
   </tr>
 </table>
@@ -125,13 +125,13 @@ My deepest engineering builds — ranked by **system architecture, multi-tenancy
 <summary><strong>▸ Deep Dive: Architecture &amp; Engineering Highlights (#1–#7)</strong></summary>
 <br />
 
-- **Smart24 Corporate E-Commerce** (`smart24.live`) — [Live](https://www.smart24.live) · [Case Study](https://tafsirchy.vercel.app/projects/smart24-corporate-ecommerce) — Decoupled `Next.js` storefront + **`NestJS`** API supporting retail flash sales and B2B bulk procurement with membership tiers, RFQ/quotation workflows, `Redis` caching, `JWT` + `Passport.js` RBAC with OTP verification, and `Stripe` checkout.
-- **Smart Youth ICT** (`smartyouthict.com`) — [Live](https://www.smartyouthict.com) · [Case Study](https://tafsirchy.vercel.app/projects/smart-youth-ict) — Production EdTech & commerce platform featuring interactive hub mapping, dynamic video resources, `Stripe` checkout, `Zustand` state, and admin operations.
-- **Shwapner Thikana LTD** (`shwapnerthikana.com`) — [Live](https://www.shwapnerthikana.com) · [Case Study](https://tafsirchy.vercel.app/projects/shwapner-thikana-ltd) — Full-stack PropTech platform (`Next.js 16` + `React 19` + `Express` + `MongoDB`) with interactive Master Plan map discovery and 3-role dashboards (Customer, Agent, Admin).
-- **Nodly** *(Multi-Tenant SaaS)* — [Live](https://getnodly.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/nodly) — Isolates agency tenants and client portals under **Better Auth RBAC** with pin-point visual deliverable annotations, versioned approvals, enforced revision caps, 3-channel alerts, and hybrid billing (`Stripe USD` + `bKash / Nagad / Bank BDT`) on `PostgreSQL` + `Prisma`.
-- **FairFix** *(Hexagonal Architecture)* — [Live](https://fairfixbd.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/fairfix) — Explicit **Ports & Adapters** decoupling domain logic across a 5-role ecosystem: reverse-bidding repair quotes, spare parts ordering, roadside SOS (`Leaflet`), and digital service logbooks. **26/26 passing Vitest tests**.
-- **BLOOD&LIFE** *(Civic / Healthcare PWA & Security)* — [Live](https://blood-life-drab.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/blood-and-life) — Bilingual (`বাংলা / English`) emergency blood dispatch monolith on `Next.js 16`, `MongoDB Atlas`, and `Upstash Redis`. 4-tier cascading geo search (`64 Districts`), 90-day recovery eligibility logic, Fraud Shield, QR certificates, split-token auth with **TOTP 2FA**, and **Web Push PWA**.
-- **ThikKoro** *(Two-Sided Marketplace · Monorepo)* — [Live](https://thikkoro.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/thikkoro) — TypeScript monorepo (`Next.js 15` + `Express 5` + `Prisma 6`, Supabase-ready) implementing Cash-on-Service + Lead-Credit monetization.
+- **Smart24 Corporate E-Commerce** (`smart24.live`) — [Live](https://www.smart24.live) · [Case Study](https://tafsirchy.vercel.app/projects/smart24-corporate-ecommerce) · [Technical Spec](https://tafsirchy.vercel.app/projects/smart24-corporate-ecommerce/spec) — Decoupled `Next.js` storefront + **`NestJS`** API supporting retail flash sales and B2B bulk procurement with membership tiers, RFQ/quotation workflows, `Redis` caching, `JWT` + `Passport.js` RBAC with OTP verification, and `Stripe` checkout.
+- **Smart Youth ICT** (`smartyouthict.com`) — [Live](https://www.smartyouthict.com) · [Case Study](https://tafsirchy.vercel.app/projects/smart-youth-ict) · [Technical Spec](https://tafsirchy.vercel.app/projects/smart-youth-ict/spec) — Production EdTech & commerce platform featuring interactive hub mapping, dynamic video resources, `Stripe` checkout, `Zustand` state, and admin operations.
+- **Shwapner Thikana LTD** (`shwapnerthikana.com`) — [Live](https://www.shwapnerthikana.com) · [Case Study](https://tafsirchy.vercel.app/projects/shwapner-thikana-ltd) · [Technical Spec](https://tafsirchy.vercel.app/projects/shwapner-thikana-ltd/spec) — Full-stack PropTech platform (`Next.js 16` + `React 19` + `Express` + `MongoDB`) with interactive Master Plan map discovery and 3-role dashboards (Customer, Agent, Admin).
+- **Nodly** *(Multi-Tenant SaaS)* — [Live](https://getnodly.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/nodly) · [Technical Spec](https://tafsirchy.vercel.app/projects/nodly/spec) — Isolates agency tenants and client portals under **Better Auth RBAC** with pin-point visual deliverable annotations, versioned approvals, enforced revision caps, 3-channel alerts, and hybrid billing (`Stripe USD` + `bKash / Nagad / Bank BDT`) on `PostgreSQL` + `Prisma`.
+- **FairFix** *(Hexagonal Architecture)* — [Live](https://fairfixbd.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/fairfix) · [Technical Spec](https://tafsirchy.vercel.app/projects/fairfix/spec) — Explicit **Ports & Adapters** decoupling domain logic across a 5-role ecosystem: reverse-bidding repair quotes, spare parts ordering, roadside SOS (`Leaflet`), and digital service logbooks. **26/26 passing Vitest tests**.
+- **BLOOD&LIFE** *(Civic / Healthcare PWA & Security)* — [Live](https://blood-life-drab.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/blood-and-life) · [Technical Spec](https://tafsirchy.vercel.app/projects/blood-and-life/spec) — Bilingual (`বাংলা / English`) emergency blood dispatch monolith on `Next.js 16`, `MongoDB Atlas`, and `Upstash Redis`. 4-tier cascading geo search (`64 Districts`), 90-day recovery eligibility logic, Fraud Shield, QR certificates, split-token auth with **TOTP 2FA**, and **Web Push PWA**.
+- **ThikKoro** *(Two-Sided Marketplace · Monorepo)* — [Live](https://thikkoro.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/thikkoro) · [Technical Spec](https://tafsirchy.vercel.app/projects/thikkoro/spec) — TypeScript monorepo (`Next.js 15` + `Express 5` + `Prisma 6`, Supabase-ready) implementing Cash-on-Service + Lead-Credit monetization.
 
 </details>
 
@@ -141,11 +141,11 @@ My deepest engineering builds — ranked by **system architecture, multi-tenancy
 
 | Rank | Platform | Category | Highlights | Stack | Links |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **#8** | **MyChamber** | Healthcare SaaS | Bilingual (`EN / বাংলা`) clinic ops with live serial queue, OTP booking, Door QR walk-in & TV kiosk. | `Next.js` `TypeScript` `Tailwind` `Zod` | [Live](https://mychamber-eta.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/mychamber) |
-| **#9** | **MotruBi** | B2C + B2B Dealership | Decoupled motorcycle showroom & wholesale dealer platform — 4 roles, PDF quotes (`jsPDF`), `helmet`/rate-limit/`Zod` API security & backend tests. | `Next.js 16` `TypeScript` `Express` `MongoDB` `Zod` `Stripe` | [Live](https://motrubi.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/motrubi-ecommerce) |
-| **#10** | **Bristiii** | Art Gallery & Commerce | Museum-grade online art gallery with GSAP generative art, curator tools, OAuth/JWT & `PDFKit` certificates. | `Next.js 16` `Express 5` `MongoDB` `Stripe` `GSAP` | [Live](https://bristiii-web.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/bristiii-art-gallery) |
-| **#11** | **Bakery & Co.** | D2C Food Commerce | Storefront with `Leaflet` delivery tracking, Stripe checkout & 3-role dashboards (Customer/Manager/Admin). | `Next.js 16` `Express` `MongoDB` `Stripe` `Leaflet` | [Live](https://online-bakery-shop-frontend.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/bakery-and-co) |
-| **#12** | **GreenNest** | D2C Storefront & Care | Indoor plant storefront & botanical consultation platform — room-matching, care diagnostics, Firebase Auth + demo mode & domain tests. | `Next.js 15` `React 19` `Tailwind v4` `Firebase` | [Live](https://mygreennest.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/greennest-plant-care) |
+| **#8** | **MyChamber** | Healthcare SaaS | Bilingual (`EN / বাংলা`) clinic ops with live serial queue, OTP booking, Door QR walk-in & TV kiosk. | `Next.js` `TypeScript` `Tailwind` `Zod` | [Live](https://mychamber-eta.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/mychamber) · [Spec](https://tafsirchy.vercel.app/projects/mychamber/spec) |
+| **#9** | **MotruBi** | B2C + B2B Dealership | Decoupled motorcycle showroom & wholesale dealer platform — 4 roles, PDF quotes (`jsPDF`), `helmet`/rate-limit/`Zod` API security & backend tests. | `Next.js 16` `TypeScript` `Express` `MongoDB` `Zod` `Stripe` | [Live](https://motrubi.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/motrubi-ecommerce) · [Spec](https://tafsirchy.vercel.app/projects/motrubi-ecommerce/spec) |
+| **#10** | **Bristiii** | Art Gallery & Commerce | Museum-grade online art gallery with GSAP generative art, curator tools, OAuth/JWT & `PDFKit` certificates. | `Next.js 16` `Express 5` `MongoDB` `Stripe` `GSAP` | [Live](https://bristiii-web.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/bristiii-art-gallery) · [Spec](https://tafsirchy.vercel.app/projects/bristiii-art-gallery/spec) |
+| **#11** | **Bakery & Co.** | D2C Food Commerce | Storefront with `Leaflet` delivery tracking, Stripe checkout & 3-role dashboards (Customer/Manager/Admin). | `Next.js 16` `Express` `MongoDB` `Stripe` `Leaflet` | [Live](https://online-bakery-shop-frontend.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/bakery-and-co) · [Spec](https://tafsirchy.vercel.app/projects/bakery-and-co/spec) |
+| **#12** | **GreenNest** | D2C Storefront & Care | Indoor plant storefront & botanical consultation platform — room-matching, care diagnostics, Firebase Auth + demo mode & domain tests. | `Next.js 15` `React 19` `Tailwind v4` `Firebase` | [Live](https://mygreennest.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/greennest-plant-care) · [Spec](https://tafsirchy.vercel.app/projects/greennest-plant-care/spec) |
 
 </details>
 
