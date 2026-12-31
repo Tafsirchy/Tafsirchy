@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 288" width="1200" height="288" role="img" aria-label="M Tafsirul Islam Chowdhury — Full-Stack Software Engineer">
   <defs>
     <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="#8b949e" opacity="0.28" />
+      <circle cx="1.5" cy="1.5" r="1" fill="#91959c" opacity="0.28" />
     </pattern>
     <linearGradient id="dotFade" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0f1117" stop-opacity="1" />
-      <stop offset="48%" stop-color="#0f1117" stop-opacity="0.92" />
-      <stop offset="100%" stop-color="#0f1117" stop-opacity="0" />
+      <stop offset="0%" stop-color="#111214" stop-opacity="1" />
+      <stop offset="48%" stop-color="#111214" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#111214" stop-opacity="0" />
     </linearGradient>
     <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.85" />
       <stop offset="50%" stop-color="#e06d53" stop-opacity="0.65" />
-      <stop offset="100%" stop-color="#242b3a" stop-opacity="0" />
+      <stop offset="100%" stop-color="#27292f" stop-opacity="0" />
     </linearGradient>
     <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.9" />
-      <stop offset="45%" stop-color="#2a3142" stop-opacity="1" />
-      <stop offset="100%" stop-color="#2a3142" stop-opacity="0" />
+      <stop offset="45%" stop-color="#2c2e34" stop-opacity="1" />
+      <stop offset="100%" stop-color="#2c2e34" stop-opacity="0" />
     </linearGradient>
     <clipPath id="cardClip">
       <rect x="0.5" y="0.5" width="1199" height="287" rx="14" />
@@ -24,7 +24,7 @@
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <rect width="1200" height="288" fill="#0f1117" />
+    <rect width="1200" height="288" fill="#111214" />
     <rect width="1200" height="288" fill="url(#dots)" />
     <rect width="1200" height="288" fill="url(#dotFade)" />
 
@@ -33,15 +33,15 @@
 
     <!-- Right-side animated architecture card -->
     <g transform="translate(856, 48)" fill="none">
-      <rect x="0" y="0" width="284" height="192" rx="12" stroke="#283144" stroke-width="1" fill="#131824" fill-opacity="0.88" />
-      <line x1="0" y1="34" x2="284" y2="34" stroke="#242d3e" stroke-width="1" />
+      <rect x="0" y="0" width="284" height="192" rx="12" stroke="#2a2d33" stroke-width="1" fill="#16171a" fill-opacity="0.88" />
+      <line x1="0" y1="34" x2="284" y2="34" stroke="#27292f" stroke-width="1" />
       <circle cx="18" cy="17" r="3" fill="#e06d53" opacity="0.9" />
       <circle cx="30" cy="17" r="3" fill="#14b8a6" opacity="0.85" />
       <circle cx="42" cy="17" r="3" fill="#3fb950" opacity="0.85" />
-      <text x="266" y="21" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e" text-anchor="end">architecture.ts</text>
+      <text x="266" y="21" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#91959c" text-anchor="end">architecture.ts</text>
 
       <!-- Vertical spine connectors -->
-      <line x1="142" y1="84" x2="142" y2="146" stroke="#3a4459" stroke-width="1.2" />
+      <line x1="142" y1="84" x2="142" y2="146" stroke="#3d4048" stroke-width="1.2" />
 
       <!-- Animated signal packet flowing UI -> API -> Data -->
       <circle cx="142" cy="84" r="3" fill="#2dd4bf">
@@ -51,19 +51,19 @@
       </circle>
 
       <!-- Layer 1 -->
-      <rect x="22" y="54" width="240" height="30" rx="7" stroke="#313b52" stroke-width="1" fill="#0f1117" />
+      <rect x="22" y="54" width="240" height="30" rx="7" stroke="#34373e" stroke-width="1" fill="#111214" />
       <circle cx="36" cy="69" r="3.5" fill="#14b8a6" />
-      <text x="48" y="73" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#e2e8f0">UI · Next.js 16 / React 19</text>
+      <text x="48" y="73" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#e6e8eb">UI · Next.js 16 / React 19</text>
 
       <!-- Layer 2 -->
-      <rect x="22" y="98" width="240" height="30" rx="7" stroke="#313b52" stroke-width="1" fill="#0f1117" />
+      <rect x="22" y="98" width="240" height="30" rx="7" stroke="#34373e" stroke-width="1" fill="#111214" />
       <circle cx="36" cy="113" r="3.5" fill="#e06d53" />
-      <text x="48" y="117" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#e2e8f0">API · Node / Express / NestJS</text>
+      <text x="48" y="117" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#e6e8eb">API · Node / Express / NestJS</text>
 
       <!-- Layer 3 -->
-      <rect x="22" y="142" width="240" height="30" rx="7" stroke="#313b52" stroke-width="1" fill="#0f1117" />
+      <rect x="22" y="142" width="240" height="30" rx="7" stroke="#34373e" stroke-width="1" fill="#111214" />
       <circle cx="36" cy="157" r="3.5" fill="#3fb950" />
-      <text x="48" y="161" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#e2e8f0">Data · Postgres / Redis</text>
+      <text x="48" y="161" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#e6e8eb">Data · Postgres / Redis</text>
     </g>
 
     <!-- Live breathing availability beacon -->
@@ -75,13 +75,13 @@
     <circle cx="76" cy="66" r="3.5" fill="#3fb950" />
     <text x="90" y="70" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#7ee787">Open to remote roles · UTC+6</text>
 
-    <text x="332" y="70" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">tafsirchy · Dhaka, Bangladesh</text>
+    <text x="332" y="70" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#91959c">tafsirchy · Dhaka, Bangladesh</text>
 
     <!-- Primary Display Name -->
-    <text x="60" y="136" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="45" font-weight="700" letter-spacing="-1.4" fill="#f8fafc">M Tafsirul Islam Chowdhury</text>
+    <text x="60" y="136" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="45" font-weight="700" letter-spacing="-1.4" fill="#f5f5f6">M Tafsirul Islam Chowdhury</text>
 
     <!-- Positioning Subtitle + blinking terminal cursor -->
-    <text x="60" y="174" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400" letter-spacing="-0.2" fill="#b4bfd0">Full-Stack Software Engineer — Shipping SaaS, Marketplaces &amp; B2B Systems</text>
+    <text x="60" y="174" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400" letter-spacing="-0.2" fill="#b8bcc4">Full-Stack Software Engineer — Shipping SaaS, Marketplaces &amp; B2B Systems</text>
     <rect x="678" y="159" width="2.5" height="19" rx="1" fill="#2dd4bf">
       <animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite" />
     </rect>
@@ -90,22 +90,22 @@
     <line x1="60" y1="208" x2="790" y2="208" stroke="url(#accentRule)" stroke-width="1" />
 
     <!-- Bottom technical stack line -->
-    <text x="60" y="240" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#8b949e">
-      <tspan fill="#e2e8f0">TypeScript</tspan>
-      <tspan dx="10" fill="#475066">·</tspan>
-      <tspan dx="10" fill="#e2e8f0">Next.js 16</tspan>
-      <tspan dx="10" fill="#475066">·</tspan>
-      <tspan dx="10" fill="#e2e8f0">NestJS</tspan>
-      <tspan dx="10" fill="#475066">·</tspan>
-      <tspan dx="10" fill="#e2e8f0">PostgreSQL</tspan>
-      <tspan dx="10" fill="#475066">·</tspan>
-      <tspan dx="10" fill="#e2e8f0">Redis</tspan>
-      <tspan dx="10" fill="#475066">·</tspan>
-      <tspan dx="10" fill="#e2e8f0">MongoDB</tspan>
-      <tspan dx="10" fill="#475066">·</tspan>
-      <tspan dx="10" fill="#e2e8f0">Prisma</tspan>
+    <text x="60" y="240" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#91959c">
+      <tspan fill="#e6e8eb">TypeScript</tspan>
+      <tspan dx="10" fill="#4a4e57">·</tspan>
+      <tspan dx="10" fill="#e6e8eb">Next.js 16</tspan>
+      <tspan dx="10" fill="#4a4e57">·</tspan>
+      <tspan dx="10" fill="#e6e8eb">NestJS</tspan>
+      <tspan dx="10" fill="#4a4e57">·</tspan>
+      <tspan dx="10" fill="#e6e8eb">PostgreSQL</tspan>
+      <tspan dx="10" fill="#4a4e57">·</tspan>
+      <tspan dx="10" fill="#e6e8eb">Redis</tspan>
+      <tspan dx="10" fill="#4a4e57">·</tspan>
+      <tspan dx="10" fill="#e6e8eb">MongoDB</tspan>
+      <tspan dx="10" fill="#4a4e57">·</tspan>
+      <tspan dx="10" fill="#e6e8eb">Prisma</tspan>
     </text>
   </g>
 
-  <rect x="0.5" y="0.5" width="1199" height="287" rx="14" fill="none" stroke="#283144" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="1199" height="287" rx="14" fill="none" stroke="#2a2d33" stroke-width="1" />
 </svg>

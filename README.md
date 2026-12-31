@@ -1,12 +1,12 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=3" />
-  <img alt="M Tafsirul Islam Chowdhury — Full-Stack Software Engineer" src="./banner.svg?v=3" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=4" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=4" />
+  <img alt="M Tafsirul Islam Chowdhury — Full-Stack Software Engineer" src="./banner.svg?v=4" width="100%" />
 </picture>
 
 <p align="center">
   <a href="https://tafsirchy.vercel.app"><img src="https://img.shields.io/badge/Portfolio-tafsirchy.vercel.app-0F766E?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:tafsirchy1000@gmail.com"><img src="https://img.shields.io/badge/Hire_%2F_Email-tafsirchy1000%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:tafsirchy1000@gmail.com"><img src="https://img.shields.io/badge/Hire_%2F_Email-tafsirchy1000%40gmail.com-181A20?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/tafsirchy"><img src="https://img.shields.io/badge/LinkedIn-tafsirchy-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/chy_tafsir"><img src="https://img.shields.io/badge/X-%40chy__tafsir-18181B?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://discord.gg/M9ZZvQbQY9"><img src="https://img.shields.io/badge/Discord-Join-4752C4?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
@@ -14,9 +14,9 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-dark.svg?v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/impact-light.svg?v=2" />
-  <img alt="Engineering impact: 98+ public repositories, 15+ live deployed apps, 29 core technologies, 5+ product verticals" src="./assets/impact-dark.svg?v=2" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-dark.svg?v=3" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/impact-light.svg?v=3" />
+  <img alt="Engineering impact: 98+ public repositories, 15+ live deployed apps, 29 core technologies, 5+ product verticals" src="./assets/impact-dark.svg?v=3" width="100%" />
 </picture>
 
 <br />
@@ -24,9 +24,9 @@
 I build **end-to-end production software** — from multi-tenant SaaS portals and reverse-bidding marketplaces to bilingual healthcare and B2B commerce platforms. My work pairs **clean architectural boundaries** (Hexagonal / modular services, typed APIs, RBAC & 2FA) with **high-craft interfaces** that convert and hold up under real payments and real users.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/systems-dark.svg?v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/systems-light.svg?v=2" />
-  <img alt="Systems architecture from interface to production" src="./assets/systems-dark.svg?v=2" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/systems-dark.svg?v=3" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/systems-light.svg?v=3" />
+  <img alt="Systems architecture from interface to production" src="./assets/systems-dark.svg?v=3" width="100%" />
 </picture>
 
 ---
@@ -40,83 +40,83 @@ Commercial platforms shipped and operating on live `.live` / `.com` domains — 
     <td width="33.3%" valign="top">
       <a href="https://www.smart24.live">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/prod-smart24-dark.svg?v=2" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/prod-smart24-light.svg?v=2" />
-          <img alt="Smart24 — smart24.live" src="./assets/prod-smart24-dark.svg?v=2" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/prod-smart24-dark.svg?v=3" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/prod-smart24-light.svg?v=3" />
+          <img alt="Smart24 — smart24.live" src="./assets/prod-smart24-dark.svg?v=3" width="100%" />
         </picture>
       </a>
-      <sub>&nbsp;<strong>#1</strong> · <a href="https://www.smart24.live"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/smart24-corporate-ecommerce">Case Study</a> · <a href="https://github.com/Tafsirchy/Corporate-Ecommerce-Smart24-">Code</a></sub>
+      <sub>&nbsp;<strong>#1</strong> · <a href="https://www.smart24.live"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/smart24-corporate-ecommerce">Case Study</a></sub>
     </td>
     <td width="33.3%" valign="top">
       <a href="https://www.smartyouthict.com">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/prod-smartyouth-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/prod-smartyouth-light.svg" />
-          <img alt="Smart Youth ICT — smartyouthict.com" src="./assets/prod-smartyouth-dark.svg" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/prod-smartyouth-dark.svg?v=2" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/prod-smartyouth-light.svg?v=2" />
+          <img alt="Smart Youth ICT — smartyouthict.com" src="./assets/prod-smartyouth-dark.svg?v=2" width="100%" />
         </picture>
       </a>
-      <sub>&nbsp;<strong>#2</strong> · <a href="https://www.smartyouthict.com"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/smart-youth-ict">Case Study</a> · <a href="https://github.com/Tafsirchy/Smart-Youth-ICT-Frontend">Code</a></sub>
+      <sub>&nbsp;<strong>#2</strong> · <a href="https://www.smartyouthict.com"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/smart-youth-ict">Case Study</a></sub>
     </td>
     <td width="33.3%" valign="top">
       <a href="https://www.shwapnerthikana.com">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/prod-shwapner-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/prod-shwapner-light.svg" />
-          <img alt="Shwapner Thikana LTD — shwapnerthikana.com" src="./assets/prod-shwapner-dark.svg" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/prod-shwapner-dark.svg?v=2" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/prod-shwapner-light.svg?v=2" />
+          <img alt="Shwapner Thikana LTD — shwapnerthikana.com" src="./assets/prod-shwapner-dark.svg?v=2" width="100%" />
         </picture>
       </a>
-      <sub>&nbsp;<strong>#3</strong> · <a href="https://www.shwapnerthikana.com"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/shwapner-thikana-ltd">Case Study</a> · <a href="https://github.com/Tafsirchy/Swapner-Thikana-LTD-FrontEnd">Code</a></sub>
+      <sub>&nbsp;<strong>#3</strong> · <a href="https://www.shwapnerthikana.com"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/shwapner-thikana-ltd">Case Study</a></sub>
     </td>
   </tr>
 </table>
 
 ### Flagship Product &amp; Architecture Builds
 
-My deepest engineering builds — ranked by **system architecture, multi-tenancy, security depth, testing, and domain complexity**.
+My deepest engineering builds — ranked by **system architecture, multi-tenancy, security depth, testing, and domain complexity**. *(Repositories are private; live previews &amp; case studies are linked below, and code walkthroughs are available on request.)*
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://getnodly.vercel.app">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-nodly-dark.svg?v=2" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/card-nodly-light.svg?v=2" />
-          <img alt="Nodly — Multi-tenant Agency & Client Portal" src="./assets/card-nodly-dark.svg?v=2" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-nodly-dark.svg?v=3" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-nodly-light.svg?v=3" />
+          <img alt="Nodly — Multi-tenant Agency & Client Portal" src="./assets/card-nodly-dark.svg?v=3" width="100%" />
         </picture>
       </a>
-      <sub>&nbsp;<strong>#4</strong> · <a href="https://getnodly.vercel.app"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/nodly">Case Study</a> · <a href="https://github.com/Tafsirchy/Nodly">Code</a></sub>
+      <sub>&nbsp;<strong>#4</strong> · <a href="https://getnodly.vercel.app"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/nodly">Case Study</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://fairfixbd.vercel.app">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-firefix-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/card-firefix-light.svg" />
-          <img alt="FairFix — Reverse-Bidding Auto Repair Marketplace" src="./assets/card-firefix-dark.svg" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-firefix-dark.svg?v=2" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-firefix-light.svg?v=2" />
+          <img alt="FairFix — Reverse-Bidding Auto Repair Marketplace" src="./assets/card-firefix-dark.svg?v=2" width="100%" />
         </picture>
       </a>
-      <sub>&nbsp;<strong>#5</strong> · <a href="https://fairfixbd.vercel.app"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/fairfix">Case Study</a> · <a href="https://github.com/Tafsirchy/FireFix">Code</a></sub>
+      <sub>&nbsp;<strong>#5</strong> · <a href="https://fairfixbd.vercel.app"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/fairfix">Case Study</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://blood-life-drab.vercel.app">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-bloodlife-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/card-bloodlife-light.svg" />
-          <img alt="BLOOD&LIFE — Bilingual National Emergency Blood Dispatch PWA" src="./assets/card-bloodlife-dark.svg" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-bloodlife-dark.svg?v=2" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-bloodlife-light.svg?v=2" />
+          <img alt="BLOOD&LIFE — Bilingual National Emergency Blood Dispatch PWA" src="./assets/card-bloodlife-dark.svg?v=2" width="100%" />
         </picture>
       </a>
-      <sub>&nbsp;<strong>#6</strong> · <a href="https://blood-life-drab.vercel.app"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/blood-and-life">Case Study</a> · <a href="https://github.com/Tafsirchy/Blood-Life">Code</a></sub>
+      <sub>&nbsp;<strong>#6</strong> · <a href="https://blood-life-drab.vercel.app"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/blood-and-life">Case Study</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://thikkoro.vercel.app">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-thikkoro-dark.svg?v=2" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/card-thikkoro-light.svg?v=2" />
-          <img alt="ThikKoro — Two-Sided Appliance Repair Marketplace" src="./assets/card-thikkoro-dark.svg?v=2" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-thikkoro-dark.svg?v=3" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-thikkoro-light.svg?v=3" />
+          <img alt="ThikKoro — Two-Sided Appliance Repair Marketplace" src="./assets/card-thikkoro-dark.svg?v=3" width="100%" />
         </picture>
       </a>
-      <sub>&nbsp;<strong>#7</strong> · <a href="https://thikkoro.vercel.app"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/thikkoro">Case Study</a> · <a href="https://github.com/Tafsirchy/ThikKoro">Code</a></sub>
+      <sub>&nbsp;<strong>#7</strong> · <a href="https://thikkoro.vercel.app"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/thikkoro">Case Study</a></sub>
     </td>
   </tr>
 </table>
@@ -125,13 +125,13 @@ My deepest engineering builds — ranked by **system architecture, multi-tenancy
 <summary><strong>▸ Deep Dive: Architecture &amp; Engineering Highlights (#1–#7)</strong></summary>
 <br />
 
-- **Smart24 Corporate E-Commerce** (`smart24.live`) — [Case Study](https://tafsirchy.vercel.app/projects/smart24-corporate-ecommerce) · [Repo](https://github.com/Tafsirchy/Corporate-Ecommerce-Smart24-) — Decoupled `Next.js` storefront + **`NestJS`** API supporting retail flash sales and B2B bulk procurement with membership tiers, RFQ/quotation workflows, `Redis` caching, `JWT` + `Passport.js` RBAC with OTP verification, and `Stripe` checkout.
-- **Smart Youth ICT** (`smartyouthict.com`) — [Case Study](https://tafsirchy.vercel.app/projects/smart-youth-ict) · [Repo](https://github.com/Tafsirchy/Smart-Youth-ICT-Frontend) — Production EdTech & commerce platform featuring interactive hub mapping, dynamic video resources, `Stripe` checkout, `Zustand` state, and admin operations.
-- **Shwapner Thikana LTD** (`shwapnerthikana.com`) — [Case Study](https://tafsirchy.vercel.app/projects/shwapner-thikana-ltd) · [Repo](https://github.com/Tafsirchy/Swapner-Thikana-LTD-FrontEnd) — Full-stack PropTech platform (`Next.js 16` + `React 19` + `Express` + `MongoDB`) with interactive Master Plan map discovery and 3-role dashboards (Customer, Agent, Admin).
-- **Nodly** *(Multi-Tenant SaaS)* — [Case Study](https://tafsirchy.vercel.app/projects/nodly) · [Repo](https://github.com/Tafsirchy/Nodly) — Isolates agency tenants and client portals under **Better Auth RBAC** with pin-point visual deliverable annotations, versioned approvals, enforced revision caps, 3-channel alerts, and hybrid billing (`Stripe USD` + `bKash / Nagad / Bank BDT`) on `PostgreSQL` + `Prisma`.
-- **FairFix** *(Hexagonal Architecture)* — [Case Study](https://tafsirchy.vercel.app/projects/fairfix) · [Repo](https://github.com/Tafsirchy/FireFix) — Explicit **Ports & Adapters** decoupling domain logic across a 5-role ecosystem: reverse-bidding repair quotes, spare parts ordering, roadside SOS (`Leaflet`), and digital service logbooks. **26/26 passing Vitest tests**.
-- **BLOOD&LIFE** *(Civic / Healthcare PWA & Security)* — [Case Study](https://tafsirchy.vercel.app/projects/blood-and-life) · [Repo](https://github.com/Tafsirchy/Blood-Life) — Bilingual (`বাংলা / English`) emergency blood dispatch monolith on `Next.js 16`, `MongoDB Atlas`, and `Upstash Redis`. 4-tier cascading geo search (`64 Districts`), 90-day recovery eligibility logic, Fraud Shield, QR certificates, split-token auth with **TOTP 2FA**, and **Web Push PWA**.
-- **ThikKoro** *(Two-Sided Marketplace · Monorepo)* — [Case Study](https://tafsirchy.vercel.app/projects/thikkoro) · [Repo](https://github.com/Tafsirchy/ThikKoro) — TypeScript monorepo (`Next.js 15` + `Express 5` + `Prisma 6`, Supabase-ready) implementing Cash-on-Service + Lead-Credit monetization.
+- **Smart24 Corporate E-Commerce** (`smart24.live`) — [Live](https://www.smart24.live) · [Case Study](https://tafsirchy.vercel.app/projects/smart24-corporate-ecommerce) — Decoupled `Next.js` storefront + **`NestJS`** API supporting retail flash sales and B2B bulk procurement with membership tiers, RFQ/quotation workflows, `Redis` caching, `JWT` + `Passport.js` RBAC with OTP verification, and `Stripe` checkout.
+- **Smart Youth ICT** (`smartyouthict.com`) — [Live](https://www.smartyouthict.com) · [Case Study](https://tafsirchy.vercel.app/projects/smart-youth-ict) — Production EdTech & commerce platform featuring interactive hub mapping, dynamic video resources, `Stripe` checkout, `Zustand` state, and admin operations.
+- **Shwapner Thikana LTD** (`shwapnerthikana.com`) — [Live](https://www.shwapnerthikana.com) · [Case Study](https://tafsirchy.vercel.app/projects/shwapner-thikana-ltd) — Full-stack PropTech platform (`Next.js 16` + `React 19` + `Express` + `MongoDB`) with interactive Master Plan map discovery and 3-role dashboards (Customer, Agent, Admin).
+- **Nodly** *(Multi-Tenant SaaS)* — [Live](https://getnodly.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/nodly) — Isolates agency tenants and client portals under **Better Auth RBAC** with pin-point visual deliverable annotations, versioned approvals, enforced revision caps, 3-channel alerts, and hybrid billing (`Stripe USD` + `bKash / Nagad / Bank BDT`) on `PostgreSQL` + `Prisma`.
+- **FairFix** *(Hexagonal Architecture)* — [Live](https://fairfixbd.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/fairfix) — Explicit **Ports & Adapters** decoupling domain logic across a 5-role ecosystem: reverse-bidding repair quotes, spare parts ordering, roadside SOS (`Leaflet`), and digital service logbooks. **26/26 passing Vitest tests**.
+- **BLOOD&LIFE** *(Civic / Healthcare PWA & Security)* — [Live](https://blood-life-drab.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/blood-and-life) — Bilingual (`বাংলা / English`) emergency blood dispatch monolith on `Next.js 16`, `MongoDB Atlas`, and `Upstash Redis`. 4-tier cascading geo search (`64 Districts`), 90-day recovery eligibility logic, Fraud Shield, QR certificates, split-token auth with **TOTP 2FA**, and **Web Push PWA**.
+- **ThikKoro** *(Two-Sided Marketplace · Monorepo)* — [Live](https://thikkoro.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/thikkoro) — TypeScript monorepo (`Next.js 15` + `Express 5` + `Prisma 6`, Supabase-ready) implementing Cash-on-Service + Lead-Credit monetization.
 
 </details>
 
@@ -141,11 +141,11 @@ My deepest engineering builds — ranked by **system architecture, multi-tenancy
 
 | Rank | Platform | Category | Highlights | Stack | Links |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **#8** | **MyChamber** | Healthcare SaaS | Bilingual (`EN / বাংলা`) clinic ops with live serial queue, OTP booking, Door QR walk-in & TV kiosk. | `Next.js` `TypeScript` `Tailwind` `Zod` | [Live](https://mychamber-eta.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/mychamber) · [Code](https://github.com/Tafsirchy/MyChamber) |
-| **#9** | **MotruBi** | B2C + B2B Dealership | Decoupled motorcycle showroom & wholesale dealer platform — 4 roles, PDF quotes (`jsPDF`), `helmet`/rate-limit/`Zod` API security & backend tests. | `Next.js 16` `TypeScript` `Express` `MongoDB` `Zod` `Stripe` | [Live](https://motrubi.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/motrubi-ecommerce) · [Code](https://github.com/Tafsirchy/Motrubi) |
-| **#10** | **Bristiii** | Art Gallery & Commerce | Museum-grade online art gallery with GSAP generative art, curator tools, OAuth/JWT & `PDFKit` certificates. | `Next.js 16` `Express 5` `MongoDB` `Stripe` `GSAP` | [Live](https://bristiii-web.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/bristiii-art-gallery) · [Code](https://github.com/Tafsirchy/Artwork-E-commerce-Platform) |
-| **#11** | **Bakery & Co.** | D2C Food Commerce | Storefront with `Leaflet` delivery tracking, Stripe checkout & 3-role dashboards (Customer/Manager/Admin). | `Next.js 16` `Express` `MongoDB` `Stripe` `Leaflet` | [Live](https://online-bakery-shop-frontend.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/bakery-and-co) · [Code](https://github.com/Tafsirchy/Online-Bakery-Shop-Frontend) |
-| **#12** | **GreenNest** | D2C Storefront & Care | Indoor plant storefront & botanical consultation platform — room-matching, care diagnostics, Firebase Auth + demo mode & domain tests. | `Next.js 15` `React 19` `Tailwind v4` `Firebase` | [Live](https://mygreennest.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/greennest-plant-care) · [Code](https://github.com/Tafsirchy/GreenNest) |
+| **#8** | **MyChamber** | Healthcare SaaS | Bilingual (`EN / বাংলা`) clinic ops with live serial queue, OTP booking, Door QR walk-in & TV kiosk. | `Next.js` `TypeScript` `Tailwind` `Zod` | [Live](https://mychamber-eta.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/mychamber) |
+| **#9** | **MotruBi** | B2C + B2B Dealership | Decoupled motorcycle showroom & wholesale dealer platform — 4 roles, PDF quotes (`jsPDF`), `helmet`/rate-limit/`Zod` API security & backend tests. | `Next.js 16` `TypeScript` `Express` `MongoDB` `Zod` `Stripe` | [Live](https://motrubi.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/motrubi-ecommerce) |
+| **#10** | **Bristiii** | Art Gallery & Commerce | Museum-grade online art gallery with GSAP generative art, curator tools, OAuth/JWT & `PDFKit` certificates. | `Next.js 16` `Express 5` `MongoDB` `Stripe` `GSAP` | [Live](https://bristiii-web.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/bristiii-art-gallery) |
+| **#11** | **Bakery & Co.** | D2C Food Commerce | Storefront with `Leaflet` delivery tracking, Stripe checkout & 3-role dashboards (Customer/Manager/Admin). | `Next.js 16` `Express` `MongoDB` `Stripe` `Leaflet` | [Live](https://online-bakery-shop-frontend.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/bakery-and-co) |
+| **#12** | **GreenNest** | D2C Storefront & Care | Indoor plant storefront & botanical consultation platform — room-matching, care diagnostics, Firebase Auth + demo mode & domain tests. | `Next.js 15` `React 19` `Tailwind v4` `Firebase` | [Live](https://mygreennest.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/greennest-plant-care) |
 
 </details>
 
@@ -156,9 +156,9 @@ My deepest engineering builds — ranked by **system architecture, multi-tenancy
 Languages, frameworks, backend systems, databases, and cloud infrastructure — **29 technologies across 5 layers**.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg?v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg?v=2" />
-  <img alt="Skills & Technologies — 29 technologies across 5 production layers" src="./assets/skills-dark.svg?v=2" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg?v=3" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg?v=3" />
+  <img alt="Skills & Technologies — 29 technologies across 5 production layers" src="./assets/skills-dark.svg?v=3" width="100%" />
 </picture>
 
 | Domain | Focus | Technologies |
@@ -196,7 +196,7 @@ Languages, frameworks, backend systems, databases, and cloud infrastructure — 
   <strong>Open to remote full-stack roles, product engineering &amp; technical collaborations.</strong><br /><br />
   <a href="mailto:tafsirchy1000@gmail.com"><img src="https://img.shields.io/badge/Start_a_Conversation-tafsirchy1000%40gmail.com-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Tafsir" /></a>
   &nbsp;
-  <a href="https://tafsirchy.vercel.app"><img src="https://img.shields.io/badge/Explore_Portfolio-tafsirchy.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore Portfolio" /></a>
+  <a href="https://tafsirchy.vercel.app"><img src="https://img.shields.io/badge/Explore_Portfolio-tafsirchy.vercel.app-181A20?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore Portfolio" /></a>
   <br /><br />
   <sub>Uttara, Dhaka, Bangladesh (UTC+6) &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/tafsirchy">LinkedIn</a> &nbsp;·&nbsp; <a href="https://x.com/chy_tafsir">X</a> &nbsp;·&nbsp; <a href="https://discord.gg/M9ZZvQbQY9">Discord</a> &nbsp;·&nbsp; <a href="https://www.facebook.com/tafsirchy.16">Facebook</a></sub>
 </p>

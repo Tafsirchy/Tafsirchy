@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 188" width="384" height="188" role="img" aria-label="Shwapner Thikana LTD — shwapnerthikana.com">
   <defs><clipPath id="c"><rect x="0.5" y="0.5" width="383" height="187" rx="12" /></clipPath></defs>
-  <rect x="0.5" y="0.5" width="383" height="187" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="383" height="187" rx="12" fill="#ffffff" stroke="#dcdcd8" stroke-width="1" />
   <rect clip-path="url(#c)" x="0" y="0" width="384" height="3.5" fill="#1a7f37" />
 
   <rect x="20" y="20" width="178" height="22" rx="11" fill="#eaf6ee" stroke="#b4dfc2" stroke-width="1" />
   <circle cx="32" cy="31" r="3" fill="#1a7f37" />
   <text x="41" y="34.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#116329">shwapnerthikana.com</text>
 
-  <text x="364" y="34.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#59636e" text-anchor="end">PROPTECH</text>
+  <text x="364" y="34.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#5f636b" text-anchor="end">PROPTECH</text>
 
-  <text x="20" y="76" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.5" fill="#0f1117">Shwapner Thikana</text>
-  <text x="20" y="99" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">Eco-luxury real estate Master Plan map</text>
-  <text x="20" y="116" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">&amp; 3-role Customer/Agent/Admin suite.</text>
+  <text x="20" y="76" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.5" fill="#181a20">Shwapner Thikana</text>
+  <text x="20" y="99" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#3f434b">Eco-luxury real estate Master Plan map</text>
+  <text x="20" y="116" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#3f434b">&amp; 3-role Customer/Agent/Admin suite.</text>
 
-  <line x1="20" y1="138" x2="364" y2="138" stroke="#e5e7ef" stroke-width="1" />
-  <text x="20" y="164" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#59636e">Next.js 16 · React 19 · MongoDB</text>
+  <line x1="20" y1="138" x2="364" y2="138" stroke="#e8e8e4" stroke-width="1" />
+  <text x="20" y="164" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#5f636b">Next.js 16 · React 19 · MongoDB</text>
   <text x="364" y="164" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1a7f37" text-anchor="end">Live ↗</text>
 </svg>
