@@ -5,12 +5,12 @@
 </picture>
 
 <p align="center">
-  <a href="https://tafsirchy.vercel.app"><img src="https://img.shields.io/badge/Portfolio-tafsirchy.vercel.app-0F766E?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:tafsirchy1000@gmail.com"><img src="https://img.shields.io/badge/Hire_%2F_Email-tafsirchy1000%40gmail.com-181A20?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/tafsirchy"><img src="https://img.shields.io/badge/LinkedIn-tafsirchy-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/chy_tafsir"><img src="https://img.shields.io/badge/X-%40chy__tafsir-18181B?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://discord.gg/M9ZZvQbQY9"><img src="https://img.shields.io/badge/Discord-Join-4752C4?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://www.facebook.com/tafsirchy.16"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://tafsirchy.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:tafsirchy1000@gmail.com"><img src="https://img.shields.io/badge/tafsirchy1000%40gmail.com-B4472F?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/tafsirchy"><img src="https://img.shields.io/badge/LinkedIn-0F766E?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/chy_tafsir"><img src="https://img.shields.io/badge/X-181A20?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://discord.gg/M9ZZvQbQY9"><img src="https://img.shields.io/badge/Discord-1A7F37?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://www.facebook.com/tafsirchy.16"><img src="https://img.shields.io/badge/Facebook-181A20?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
 
 <picture>
