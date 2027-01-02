@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 382" width="1200" height="382" role="img" aria-label="Skills and Technologies — 29 technologies across 5 layers">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 382" width="1200" height="382" role="img" aria-label="Skills and Technologies — 29 technologies (30 logos) across 5 layers">
   <rect x="0.5" y="0.5" width="1199" height="381" rx="12" fill="#faf9f6" stroke="#dcdcd8" stroke-width="1" />
   <text x="32" y="30" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="0.8" fill="#5f636b">TECH STACK &amp; CAPABILITIES  —  5 PRODUCTION LAYERS</text>
-  <text x="1168" y="30" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#0f766e" text-anchor="end">Production-tested</text>
+  <text x="1168" y="30" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#0f766e" text-anchor="end">Core + Systems</text>
   <line x1="32" y1="44" x2="1168" y2="44" stroke="#e2e6ee" stroke-width="1" />
   <rect x="32" y="60" width="1136" height="94" rx="10" fill="#ffffff" stroke="#e2e6ee" stroke-width="1" />
-  <text x="52" y="81" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.6" fill="#181a20">CORE LANGUAGES</text>
+  <text x="52" y="81" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.6" fill="#181a20">LANGUAGES (PRIMARY + SYSTEMS)</text>
   <text x="1148" y="81" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#5f636b" text-anchor="end">10</text>
   <g transform="translate(68, 92)">
     <g transform="scale(0.140625)"><g transform="translate(0, 0)">

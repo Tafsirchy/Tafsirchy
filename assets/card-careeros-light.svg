@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 216" width="584" height="216" role="img" aria-label="CareerOS — Active Career Diagnostic and Readiness SaaS">
+  <defs><clipPath id="topClip"><rect x="0.5" y="0.5" width="583" height="215" rx="12" /></clipPath></defs>
+  <rect x="0.5" y="0.5" width="583" height="215" rx="12" fill="#ffffff" stroke="#dcdcd8" stroke-width="1" />
+  <rect clip-path="url(#topClip)" x="0" y="0" width="584" height="3.5" fill="#0f766e" opacity="0.92" />
+
+  <rect x="26" y="24" width="136" height="22" rx="11" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1" />
+  <text x="94" y="38.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#115e59" text-anchor="middle">AI SAAS · MV3</text>
+
+  <circle cx="514" cy="35" r="3.5" fill="#1a7f37" />
+  <text x="524" y="38.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5f636b">Live</text>
+
+  <!-- Mini UI illustration -->
+  <g transform="translate(412, 62)" fill="none">
+    <rect x="0" y="0" width="144" height="92" rx="8" fill="#f6f5f1" stroke="#e0e0dc" stroke-width="1" />
+    <text x="12" y="19" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#0f766e">JD DIAGNOSTIC</text>
+    <text x="132" y="19" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#c04d35" text-anchor="end">EN/BN</text>
+    <rect x="12" y="30" width="120" height="6" rx="3" fill="#e5e5e0" />
+    <rect x="12" y="30" width="102" height="6" rx="3" fill="#0f766e" />
+    <rect x="12" y="43" width="120" height="6" rx="3" fill="#e5e5e0" />
+    <rect x="12" y="43" width="84" height="6" rx="3" fill="#c04d35" />
+    <rect x="12" y="56" width="120" height="6" rx="3" fill="#e5e5e0" />
+    <rect x="12" y="56" width="66" height="6" rx="3" fill="#1a7f37" />
+    <text x="12" y="80" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#5f636b">27 TABLES · 49 APIS</text>
+  </g>
+
+  <text x="26" y="84" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="-0.6" fill="#181a20">CareerOS</text>
+  <text x="26" y="110" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#3f434b">Active career diagnostic SaaS — JD parsing, GitHub-</text>
+  <text x="26" y="129" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#3f434b">verified skills, bilingual AI Copilot &amp; Chrome clipper.</text>
+  <text x="26" y="152" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#115e59">5-pkg Turborepo · Gemini 2.5 · SSRF-safe</text>
+
+  <line x1="26" y1="168" x2="558" y2="168" stroke="#e8e8e4" stroke-width="1" />
+
+  <text x="26" y="192" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#5f636b">Next.js 15 · Drizzle · PostgreSQL · Redis · MV3</text>
+  <text x="558" y="192" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f766e" text-anchor="end">Live ↗</text>
+</svg>
