@@ -68,7 +68,7 @@ Commercial platforms shipped and operating on live `.live` / `.com` domains — 
 
 ### Flagship Product &amp; Architecture Builds
 
-My deepest engineering builds — ranked by **system architecture, multi-tenancy, security depth, testing, and domain complexity**. Commercial &amp; flagship repos are private or transitioning to private; documented builds link to their Live App, Case Study, and public Technical Spec — **code walkthroughs are available on request via [email](mailto:tafsirchy1000@gmail.com).**
+My deepest engineering builds — ranked by **system architecture, multi-tenancy, security depth, testing, and domain complexity**. Commercial &amp; flagship repos are private or transitioning to private; every project links directly to its Live App, Case Study, and public Technical Spec — **code walkthroughs are available on request via [email](mailto:tafsirchy1000@gmail.com).**
 
 <table>
   <tr>
@@ -80,7 +80,7 @@ My deepest engineering builds — ranked by **system architecture, multi-tenancy
           <img alt="CareerOS — Active Career Diagnostic &amp; Readiness SaaS" src="./assets/card-careeros-dark.svg?v=1" width="100%" />
         </picture>
       </a>
-      &nbsp;<strong>#4</strong> · <a href="https://usecareeros.vercel.app"><strong>Live ↗</strong></a> · <em>Case Study &amp; Spec coming soon</em>
+      &nbsp;<strong>#4</strong> · <a href="https://usecareeros.vercel.app"><strong>Live ↗</strong></a> · <a href="https://tafsirchy.vercel.app/projects/careeros">Case Study</a> · <a href="https://tafsirchy.vercel.app/projects/careeros/spec">Spec</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://getnodly.vercel.app">
@@ -124,7 +124,7 @@ My deepest engineering builds — ranked by **system architecture, multi-tenancy
 - **Smart24 Corporate E-Commerce** (`smart24.live`) — [Live](https://www.smart24.live) · [Case Study](https://tafsirchy.vercel.app/projects/smart24-corporate-ecommerce) · [Technical Spec](https://tafsirchy.vercel.app/projects/smart24-corporate-ecommerce/spec) — Decoupled `Next.js` storefront + **`NestJS`** API supporting retail flash sales and B2B bulk procurement with membership tiers, RFQ/quotation workflows, `Redis` caching, `JWT` + `Passport.js` RBAC with OTP verification, and `Stripe` checkout.
 - **Smart Youth ICT** (`smartyouthict.com`) — [Live](https://www.smartyouthict.com) · [Case Study](https://tafsirchy.vercel.app/projects/smart-youth-ict) · [Technical Spec](https://tafsirchy.vercel.app/projects/smart-youth-ict/spec) — Production EdTech & commerce platform featuring interactive hub mapping, dynamic video resources, `Stripe` checkout, `Zustand` state, and admin operations.
 - **Shwapner Thikana LTD** (`shwapnerthikana.com`) — [Live](https://www.shwapnerthikana.com) · [Case Study](https://tafsirchy.vercel.app/projects/shwapner-thikana-ltd) · [Technical Spec](https://tafsirchy.vercel.app/projects/shwapner-thikana-ltd/spec) — Full-stack PropTech platform (`Next.js 16` + `React 19` + `Express` + `MongoDB`) with interactive Master Plan map discovery and 3-role dashboards (Customer, Agent, Admin).
-- **CareerOS** *(AI SaaS · Turborepo Monorepo)* — [Live](https://usecareeros.vercel.app) · *Case Study &amp; Spec coming soon* — Helps job seekers turn job descriptions and rejections into verified skill roadmaps and tailored applications.
+- **CareerOS** *(AI SaaS · Turborepo Monorepo)* — [Live](https://usecareeros.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/careeros) · [Technical Spec](https://tafsirchy.vercel.app/projects/careeros/spec) — Helps job seekers turn job descriptions and rejections into verified skill roadmaps and tailored applications.
   - 5-package TypeScript monorepo (`99.5% TS`, **26** App Router pages, **49** REST APIs, **27** PostgreSQL tables via `Drizzle ORM`) + **Chrome MV3** job clipper extension.
   - Bilingual (`EN / বাংলা`) **Gemini 2.5 Flash** AI Copilot, **SSRF-safe** GitHub proof checks, **Upstash Redis/QStash**, atomic SQL bKash/SSLCommerz billing, **Better Auth RBAC**, immutable audit log, and **11** SMTP/Resend email templates.
 - **Nodly** *(Multi-Tenant SaaS)* — [Live](https://getnodly.vercel.app) · [Case Study](https://tafsirchy.vercel.app/projects/nodly) · [Technical Spec](https://tafsirchy.vercel.app/projects/nodly/spec) — Isolates agency tenants and client portals under **Better Auth RBAC** with pin-point visual deliverable annotations, versioned approvals, enforced revision caps, 3-channel alerts, and hybrid billing (`Stripe USD` + `bKash / Nagad / Bank BDT`) on `PostgreSQL` + `Prisma`.
